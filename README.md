@@ -93,6 +93,20 @@ Project documentation and research materials are maintained in the [`docs/`](doc
 
 The final academic report will consolidate the findings from all four tasks and present the complete analysis.
 
+## Diagrams
+
+## Data Flow Diagram
+
+![PHP2Shell Data Flow Diagram](../../docs/diagrams/data-flow-diagram.png)
+
+## Attack Flow Diagram
+
+![PHP2Shell Attack Flow Diagram](../../docs/diagrams/attack-flow-diagram.png)
+
+## STRIDE Threat Model
+
+![PHP2Shell STRIDE Threat Model](../../docs/diagrams/stride-threat-model.png)
+
 ## Technologies and Security Concepts
 
 **Primary focus:**
@@ -118,6 +132,10 @@ The final academic report will consolidate the findings from all four tasks and 
 ## Project Status
 
 The repository is being developed as a structured academic research project. Research materials, diagrams, references, and the final report will be added as the analysis progresses.
+
+## Aouter
+
+Minase Mengesha
 
 ---
 
